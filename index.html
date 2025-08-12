@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSGO饰品价格计算器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>CSGO饰品价格计算器</h1>
+        <div class="calculator">
+            <div class="input-group">
+                <label for="purchase-price">第三方平台购入价 (¥):</label>
+                <input type="number" id="purchase-price" placeholder="输入购入价格">
+            </div>
+            <div class="input-group">
+                <label for="listing-price">挂刀折扣 (%):</label>
+                <input type="number" id="listing-price" placeholder="输入挂刀折扣">
+            </div>
+            <button id="calculate-btn">计算</button>
+            <div class="result">
+                <div class="result-item">
+                    <span class="label">Steam市场售价:</span>
+                    <span id="steam-price">-</span>
+                </div>
+                <div class="result-item">
+                    <span class="label">Steam钱包到账金额:</span>
+                    <span id="wallet-amount">-</span>
+                </div>
+                <div class="result-item">
+                    <span class="label">利润:</span>
+                    <span id="profit">-</span>
+                </div>
+            </div>
+            <div class="note">
+                <p>注: 根据公式 Steam售价 = Steam钱包到账金额 × 1.15 计算</p>
+                <p>挂刀折扣 = 购入价 / Steam钱包到账金额 × 100%</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
